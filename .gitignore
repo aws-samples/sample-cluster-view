@@ -1,0 +1,55 @@
+Last login: Wed May 13 23:26:43 on ttys001
+bpguasch@50f265f2afd7 sample-cluster-view % cd     
+bpguasch@50f265f2afd7 ~ % cd Documents/Projects/ecsview/infra 
+bpguasch@50f265f2afd7 infra % vim .gitignore 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*.swp
+package-lock.json
+__pycache__
+.pytest_cache
+.venv
+*.egg-info
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+.idea*
+
+assets/web_app/.env
+assets/web_app/node_modules
+
+.DS_Store
+
+assets/.$architecture.drawio.bkp
+assets/web_app.zip

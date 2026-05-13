@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+  'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+  monospace;
+}
+
+.ellipsis {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+}
+
+@keyframes task-pulse-opacity {
+    0%, 100%    { opacity: 1; }
+    50%         { opacity: 0.2; }
+}
+
+@keyframes ci-pulse-opacity {
+    0%, 100%    { opacity: 1; }
+    50%         { opacity: 0.5; }
+}
+
+.task-status-PENDING,
+.task-status-PROVISIONING,
+.task-status-DEPROVISIONING,
+.task-status-ACTIVATING,
+.task-status-DEACTIVATING,
+.task-status-STOPPING
+ {
+    animation: task-pulse-opacity 1.25s ease-in-out infinite;
+}
+
+.ci-status-REGISTERING,
+.ci-status-DEREGISTERING,
+.ci-status-DRAINING
+{
+    animation: ci-pulse-opacity 1.25s ease-in-out infinite;
+}
+
+.task-filter-no-match:not(.task-status-PENDING):not(.task-status-PROVISIONING):not(.task-status-DEPROVISIONING):not(.task-status-ACTIVATING):not(.task-status-DEACTIVATING):not(.task-status-STOPPING) {
+    opacity: 0.3;
+}
