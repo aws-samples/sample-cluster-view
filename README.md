@@ -13,6 +13,8 @@ Cluster view is the ECS equivalent of [kube-ops-view](https://codeberg.org/hjaco
 
 It works across multiple clusters and multiple regions from a single deployment.
 
+![Panel](assets/panel.png)
+
 ## Features
 
 - **Spatial cluster view** — container instances laid out by AZ with colour-coded boundaries
